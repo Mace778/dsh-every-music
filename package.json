@@ -1,0 +1,53 @@
+{
+  "name": "dsh-every-music",
+  "version": "1.0.9",
+  "private": true,
+  "type": "module",
+  "description": "Music player for DeepSeek Harness: local library, Luoxue-compatible source scripts, online search and playback, playlists, favorites, floating capsule and a right-sidebar library manager.",
+  "license": "MIT",
+  "author": "Mace778",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mace778/dsh-every-music.git"
+  },
+  "homepage": "https://github.com/Mace778/dsh-every-music",
+  "bugs": {
+    "url": "https://github.com/Mace778/dsh-every-music/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "music",
+    "luoxue"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "assets",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

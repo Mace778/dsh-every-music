@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Every Music">
+  <defs>
+    <linearGradient id="em-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f7cff"/>
+      <stop offset="55%" stop-color="#7a4dff"/>
+      <stop offset="100%" stop-color="#c04bff"/>
+    </linearGradient>
+    <linearGradient id="em-disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="15" fill="url(#em-bg)"/>
+  <circle cx="32" cy="32" r="18" fill="none" stroke="url(#em-disc)" stroke-width="2.4" opacity="0.9"/>
+  <circle cx="32" cy="32" r="14" fill="none" stroke="#ffffff" stroke-width="1.1" opacity="0.35"/>
+  <circle cx="32" cy="32" r="4.6" fill="#ffffff" opacity="0.96"/>
+  <circle cx="32" cy="32" r="1.7" fill="#7a4dff"/>
+  <path d="M32 14a18 18 0 0 1 15.6 9" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M46.5 40.5a15 15 0 0 1-11.2 6.7" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/>
+</svg>
